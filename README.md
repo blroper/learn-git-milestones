@@ -225,7 +225,7 @@ Now that we have basic Git commands out of the way use Git to create and turn in
 Step | Description | Completed
 --- | --- | ---
 2-1 | 1st Favorite emoji | 😟
-2-2 | Link to `commit #1 from Github.com` | [commit #1 from Github.com]([url](https://github.com/blroper/learn-git-milestones/commit/b6b6c838e2f47a22d5c70a013d7c6a5fd414ac3a))
+2-2 | Link to `commit #1 from Github.com` | [commit #1 from Github.com](https://github.com/blroper/learn-git-milestones/commit/b6b6c838e2f47a22d5c70a013d7c6a5fd414ac3a)
 2-3 | Link to markdown tables docs | https://www.codecademy.com/resources/docs/markdown/tables
 2-4 | What does `log` do? |
 3-1 | 2nd Favorite emoji |
