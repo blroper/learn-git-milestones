@@ -233,7 +233,7 @@ Step | Description | Completed
 4-1 | Full path to your working directory |  /Users/blakeroper/Documents/GitHub/learn-git-milestones
 4-2 | Link to `commit #3 from CLI` | https://github.com/blroper/learn-git-milestones/commit/d16642acff96586e27f7d19457e152de566ea470
 5-1 | Link to `first-website` github.com repo page | https://github.com/blroper/first-website
-6-1 | Link to `first-website` github.io "project site" |
+6-1 | Link to `first-website` github.io "project site" | https://blroper.github.io/learn-git-milestones/
 
 
 
