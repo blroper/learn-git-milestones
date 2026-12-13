@@ -230,7 +230,7 @@ Step | Description | Completed
 2-4 | What does `log` do? | Show commit history 
 3-1 | 2nd Favorite emoji | 👎
 3-2 | Link to `commit #2 from Github Desktop` | [https://github.com/blroper/learn-git-milestones/commit/c2dfa3a402dbf3b8589758e6327b8dbe0420e1d6)
-4-1 | Full path to your working directory | /Users/blakeroper/Documents/GitHub/learn-git-milestones
+4-1 | Full path to your working directory |  /Users/blakeroper/Documents/GitHub/learn-git-milestones
 4-2 | Link to `commit #3 from CLI` |
 5-1 | Link to `first-website` github.com repo page |
 6-1 | Link to `first-website` github.io "project site" |
